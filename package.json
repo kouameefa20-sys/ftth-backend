@@ -1,21 +1,17 @@
 {
-  "name": "backend",
+  "name": "ftth-backend",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "description": "Backend FTTH Smart Install",
+  "main": "server.js",
   "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
   "dependencies": {
+    "express": "^5.2.1",
     "cors": "^2.8.6",
     "dotenv": "^17.4.2",
-    "express": "^5.2.1",
     "mysql": "^2.18.1",
-    "mysql2": "^3.22.5",
-    "react-router-dom": "^7.18.0"
+    "mysql2": "^3.22.5"
   }
 }
